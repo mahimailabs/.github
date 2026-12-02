@@ -45,6 +45,8 @@ We are the open-source side of [Mahimai AI](https://mahimai.ca). The tools here 
 
 #### From the blog
 <!-- writing starts -->
+[Beyond MOS: Measuring TTS Quality Objectively](https://mahimai.ca/blog/beyond-mos-objective-tts-metrics)<br><sub>Nov 2026</sub>
+
 [What is SIPREC? How to get live call audio into an AI agent](https://mahimai.ca/blog/siprec-explained)<br><sub>Nov 2026</sub>
 <!-- writing ends -->
 
@@ -54,6 +56,8 @@ More on [mahimai.ca/blog](https://mahimai.ca/blog)
 
 #### Recently merged
 <!-- merged starts -->
+[Post: Beyond MOS: Measuring TTS Quality Objectively](https://github.com/mahimailabs/mahimai.blogs/pull/51)<br><sub>mahimai.blogs · Dec 2026 · @mahimairaja</sub>
+
 [docs(capacity): README opens with the capacity test and a real run](https://github.com/mahimailabs/voicegateway/pull/480)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
 
 [feat(capacity): console report download, answer tail and test by name](https://github.com/mahimailabs/voicegateway/pull/479)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
@@ -63,8 +67,6 @@ More on [mahimai.ca/blog](https://mahimai.ca/blog)
 [feat(capacity): one-command capacity test with HTML, Markdown and JSON reports](https://github.com/mahimailabs/voicegateway/pull/477)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
 
 [Photograph every console page into docs/screens](https://github.com/mahimailabs/voicegateway/pull/476)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
-
-[Count Cloud plans in credits and add retention, project and member limits](https://github.com/mahimailabs/voicegateway/pull/473)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
 <!-- merged ends -->
 
 Contributions are welcome in every repository.
