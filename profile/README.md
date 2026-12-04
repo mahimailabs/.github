@@ -56,6 +56,8 @@ More on [mahimai.ca/blog](https://mahimai.ca/blog)
 
 #### Recently merged
 <!-- merged starts -->
+[Beyond MOS: Malarvizhi as sole author, with LinkedIn and photo](https://github.com/mahimailabs/mahimai.blogs/pull/52)<br><sub>mahimai.blogs · Dec 2026 · @mahimairaja</sub>
+
 [Post: Beyond MOS: Measuring TTS Quality Objectively](https://github.com/mahimailabs/mahimai.blogs/pull/51)<br><sub>mahimai.blogs · Dec 2026 · @mahimairaja</sub>
 
 [docs(capacity): README opens with the capacity test and a real run](https://github.com/mahimailabs/voicegateway/pull/480)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
@@ -65,8 +67,6 @@ More on [mahimai.ca/blog](https://mahimai.ca/blog)
 [feat(capacity): report a buyer can read in a minute](https://github.com/mahimailabs/voicegateway/pull/478)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
 
 [feat(capacity): one-command capacity test with HTML, Markdown and JSON reports](https://github.com/mahimailabs/voicegateway/pull/477)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
-
-[Photograph every console page into docs/screens](https://github.com/mahimailabs/voicegateway/pull/476)<br><sub>voicegateway · Nov 2026 · @mahimairaja</sub>
 <!-- merged ends -->
 
 Contributions are welcome in every repository.
